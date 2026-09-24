@@ -11,6 +11,13 @@ export interface PatientDemographics {
   height?: number;
 }
 
+export interface Medication {
+  name: string;
+  dosage: string;
+  frequency: string;
+  duration: string;
+}
+
 export interface Visit {
   id: string;
   date: string; // ISO string
@@ -23,6 +30,7 @@ export interface Visit {
     temperature?: number;
   };
   notes: string;
+  medications?: Medication[];
   previous_entry_id?: string; // For corrections (immutable logic)
 }
 

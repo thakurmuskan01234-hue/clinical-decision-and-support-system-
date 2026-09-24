@@ -1,0 +1,22 @@
+[
+  ["Aspirin", "Warfarin"],
+  ["Lisinopril", "Potassium"],
+  ["Simvastatin", "Amiodarone"],
+  ["Clopidogrel", "Omeprazole"],
+  ["Ibuprofen", "Methotrexate"],
+  ["Digoxin", "Verapamil"],
+  ["Sildenafil", "Nitroglycerin"],
+  ["Fluoxetine", "Phenelzine"],
+  ["Levothyroxine", "Calcium Carbonate"],
+  ["Metronidazole", "Alcohol"],
+  ["Ciprofloxacin", "Tizanidine"],
+  ["Azithromycin", "Pimozide"],
+  ["Tramadol", "Ondansetron"],
+  ["Carbamazepine", "Erythromycin"],
+  ["Allopurinol", "Azathioprine"],
+  ["Phenytoin", "Fluconazole"],
+  ["Spironolactone", "Enalapril"],
+  [" Lithium", "Hydrochlorothiazide"],
+  ["Warfarin", "Bactrim"],
+  ["Methadone", "Citalopram"]
+]

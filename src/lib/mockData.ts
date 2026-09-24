@@ -1,4 +1,4 @@
-import { Doctor, Patient, AI_Response } from '../types';
+import { Doctor, Patient } from '../types';
 
 export const MOCK_DOCTOR: Doctor = {
   id: 'd-1234',
@@ -79,15 +79,3 @@ export const MOCK_PATIENTS: Patient[] = [
   }
 ];
 
-export const MOCK_AI_RESPONSE: AI_Response = {
-  alerts: [
-    { type: 'error', message: 'Critical: Elevated blood pressure (160/95) requires immediate attention.' },
-    { type: 'warning', message: 'Warning: Chest pain radiating to left arm is strongly indicative of cardiac ischemia.' }
-  ],
-  suggested_tests: ['ECG', 'Troponin levels', 'Chest X-ray'],
-  differential_diagnoses: [
-    'Acute Myocardial Infarction',
-    'Unstable Angina',
-    'Pulmonary Embolism'
-  ]
-};

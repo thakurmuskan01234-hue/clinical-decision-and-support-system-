@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { Input } from '../components/Input';
 import { Button } from '../components/Button';
@@ -9,9 +8,8 @@ import { Toast } from '../components/Toast';
 import { usePatientStore } from '../store/usePatientStore';
 
 export const Dashboard: React.FC = () => {
-  const { patientsList, loadPatients, setActivePatient } = usePatientStore();
+  const { patientsList, loadPatients } = usePatientStore();
   const [searchQuery, setSearchQuery] = useState('');
-  const navigate = useNavigate();
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState('');
 

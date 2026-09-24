@@ -2,12 +2,16 @@ import React from 'react';
 import { Input } from '../../components/Input';
 import { Button } from '../../components/Button';
 import { useNavigate } from 'react-router-dom';
+import { useDoctorStore } from '../../store/useDoctorStore';
+import { MOCK_DOCTOR } from '../../lib/mockData';
 
 export const LoginForm: React.FC = () => {
   const navigate = useNavigate();
+  const login = useDoctorStore((s) => s.login);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    login(MOCK_DOCTOR);
     navigate('/dashboard');
   };
 
